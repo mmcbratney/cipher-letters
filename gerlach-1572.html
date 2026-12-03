@@ -17,9 +17,9 @@
 <h1>Flowers of sulphur and the corruption of Sol: Johann Gerlach's cipher recipe book, 1572-76</h1>
 <p class="dek">A German alchemist's notebook written in pictorial signs. The key is Julius Kohn's, made in 1889 and filed in the volume. What is new here is the reading of seventeen pages, for which no published reading was found, and since 28 Nov 2026 a decode of every remaining cipher page.</p>
 <div class="badges">
-  <span class="badge status">Read in part: 1,260 of 1,394 words (0.904)</span>
+  <span class="badge status">Read in part: 1,268 of 1,394 words (0.910)</span>
   <span class="badge">Read with a known key (Kohn 1889)</span>
-  <span class="badge">pp.20-178 decoded, not read: 96.0% of letters (PR #1047, under review)</span>
+  <span class="badge">pp.20-123 and 161-178 decoded, not read: 96.0% of letters (PR #1047, merged)</span>
   <span class="badge caveat">AI-assisted; no person has read the signs without AI</span>
 </div>
 
@@ -28,7 +28,7 @@
   <dt>Book</dt><dd>Johann Gerlach (Girlach), <em>Occulta scripta chymica</em> (1572-76): 178 handwritten pages of the "Secreta alchemica" in cipher (pp.7-178; pp.179-207 partly). German alchemy and medicine; no addressee.</dd>
   <dt>Held at</dt><dd>Wellcome Collection, London, MS.309 (b19695561): <a href="https://wellcomecollection.org/works/vq9e75rz">catalogue record</a></dd>
   <dt>Cipher</dt><dd>Homophonic substitution on pictorial signs: 52 sign labels, one to three (once four) per letter, with a word divider</dd>
-  <dt>Read</dt><dd>pp.7-10 and 13-19, and the opening lines of pp.40, 107, 112, 115, 156 and 177: 17 of about 172 cipher pages. 1,260 of 1,394 words carry no doubt mark, bracket or hole (90.4%). Every other cipher page (pp.20-178) is now decoded blind but not yet read: see below.</dd>
+  <dt>Read</dt><dd>pp.7-10 and 13-19, and the opening lines of pp.40, 107, 112, 115, 156 and 177: 17 of about 172 cipher pages. 1,268 of 1,394 words carry no doubt mark, bracket or hole (91.0%; 1,260, 90.4%, before Brice Dudout's blind sign check of pp.8-13 was applied on 2 Dec 2026, PR #1143). Every other cipher page (pp.20-178) is now decoded blind but not yet read: see below.</dd>
   <dt>Record</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gerlach1252">Cyphersolver, targets/gerlach1252</a> (catalogue 1252, <a href="https://github.com/dbourdeau/cyphersolver/issues/439">issue #439</a>; later tests in PR #686 and PR #930; pp.20-123 and 161-178 in <a href="https://github.com/dbourdeau/cyphersolver/pull/1047">PR #1047</a>, open); dated record of pp.20-178 on Zenodo: <a href="https://doi.org/10.5281/zenodo.24614771">10.5281/zenodo.24614771</a>; maintainer's write-up: <a href="https://cyphersolver.com/gerlach1252.html">gerlach1252</a></dd>
 </dl></div>
 
@@ -89,7 +89,7 @@
 <h2>How much is read?</h2>
 <table>
   <tr><th></th><th>Words read (no doubt mark, bracket or hole)</th></tr>
-  <tr><td>All 17 pages and parts</td><td>1,260 of 1,394 = 90.4%</td></tr>
+  <tr><td>All 17 pages and parts</td><td>1,268 of 1,394 = 91.0% (1,260 = 90.4% before the sign check of 2 Dec 2026)</td></tr>
   <tr><td>p.7</td><td>92 of 96 = 95.8%</td></tr>
   <tr><td>p.8</td><td>99 of 111 = 89.2%</td></tr>
   <tr><td>p.9</td><td>91 of 118 = 77.1%</td></tr>
@@ -111,7 +111,7 @@
 <p>Each batch passed the shuffled-key control (0 of 5,000 at two seeds). The repository's reading check gives the reading a clean share of 0.466, "marginal", so these pages too are <strong>decoded, not read</strong>, and are not counted above. The project's check counted about 2,639 words, 92.9% with no judge's mark (by the judges' own word breaks, so approximate). What keeps it at "decoded, not read", in the check's words: the reading is the judges' line-by-line text, the English is a page summary, and no doubtful sign was checked on the images.</p>
 <p>The pages run on with gold: dissolved in aqua regis, brought to an oil with spirit of wine and sal armoniack, digested in horse dung; a red precipitate multiplied and used for projection with borax; salt of tartar made snow-white, the "arcanum philosophorum"; and a gold calx parted with aqua fortis. <span class="tag">from Claude's page summaries; unchecked</span></p>
 
-<h3>pp.20-123 and 161-178: twelve blind batches (28 Nov 2026, PR #1047, under review)</h3>
+<h3>pp.20-123 and 161-178: twelve blind batches (28 Nov 2026, PR #1047, merged 2 Dec 2026)</h3>
 <p>The remaining cipher pages were done the same way as pp.141-160: a Claude session copied the signs from the Wellcome images with neutral labels and no letter values; each batch was frozen, decoded once with Kohn's key (unchanged), and judged letter by letter by a separate Claude session that saw only the decoded letters. The figures below are the script's re-count of the judges' sheets, first pass, with no emendation.</p>
 <table>
   <tr><th>Batch</th><th>Pages</th><th>Letters that make sense (strict judge)</th></tr>
@@ -154,7 +154,7 @@
   <li>Cyphersolver, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gerlach1252">targets/gerlach1252</a>: key table, transcriptions, decodes, readings, translations, counts and checks.</li>
   <li>Cyphersolver <a href="https://github.com/dbourdeau/cyphersolver/issues/439">issue #439</a> (the contribution) and <a href="https://github.com/dbourdeau/cyphersolver/pull/930">PR #930</a> (pp.141-160).</li>
   <li>Cyphersolver write-up: <a href="https://cyphersolver.com/gerlach1252.html">gerlach1252</a>.</li>
-  <li>Cyphersolver <a href="https://github.com/dbourdeau/cyphersolver/pull/1047">PR #1047</a> (pp.20-123 and 161-178, open).</li>
+  <li>Cyphersolver <a href="https://github.com/dbourdeau/cyphersolver/pull/1047">PR #1047</a> (pp.20-123 and 161-178, merged).</li>
   <li>McBratney, M. (2026). Johann Gerlach, Occulta scripta chymica (Wellcome Collection MS.309, 1572-76): cipher pages 20-178 decoded with Julius Kohn's key of 1889. Zenodo. <a href="https://doi.org/10.5281/zenodo.24614771">10.5281/zenodo.24614771</a></li>
 </ol>
 </main>
