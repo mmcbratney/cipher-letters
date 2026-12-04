@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bernard Zabłocki's Berlin cipher despatches to Stanisław August, 1789-1793 · Cipher Letters</title>
-<meta name="description" content="The numerical code of Bernard Zabłocki, Polish minister-resident in Berlin, in his despatches to King Stanisław August (AGAD, Zbiór Popielów): key recovered in part from the Warsaw clear copies and tested on held-out despatches. In progress; the key and readings are held back until the hard-copy prior-art check is answered.">
+<meta name="description" content="The numerical code of Bernard Zabłocki, Polish minister-resident in Berlin, in his despatches to King Stanisław August (AGAD, Zbiór Popielów): key recovered in part from the Warsaw clear copies and tested on held-out despatches. In progress; the key is public in Cyphersolver and holds on three pre-registered held-out rounds to October 1793.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,11 +15,11 @@
 <main>
 <p class="crumb"><a href="index.html">Cipher Letters</a> › Warsaw, Archiwum Główne Akt Dawnych › 1789-1793</p>
 <h1>Bernard Zabłocki's Berlin cipher despatches to Stanisław August, 1789-1793</h1>
-<p class="dek">In the years of the Great Sejm and the Second Partition, the King's man in Berlin wrote home in a numerical code. The Warsaw chancery deciphered many despatches into clear copies, which survive. From those copies a large part of the code has been rebuilt here and tested on despatches kept out of the build. The key and the readings are not published yet.</p>
+<p class="dek">In the years of the Great Sejm and the Second Partition, the King's man in Berlin wrote home in a numerical code. The Warsaw chancery deciphered many despatches into clear copies, which survive. From those copies a large part of the code has been rebuilt here and tested on despatches kept out of the build. The key is now public in Cyphersolver; the readings of 1792 are not yet at the read bar.</p>
 <div class="badges">
   <span class="badge status">In progress: key recovered in part, tested on held-out despatches</span>
   <span class="badge">Key from adjacent plaintext (the Warsaw clear copies)</span>
-  <span class="badge">Held as in progress at Cyphersolver (<a href="https://github.com/dbourdeau/cyphersolver/pull/1216">PR #1216</a>); no key filed</span>
+  <span class="badge">Key filed and merged at Cyphersolver (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/zablocki1780">zablocki1780</a>); H3 and 1792 in <a href="https://github.com/dbourdeau/cyphersolver/pull/1280">PR #1280</a></span>
   <span class="badge caveat">AI-assisted; no person has checked a passage against the images</span>
 </div>
 
@@ -27,16 +27,20 @@
   <dt>Despatches</dt><dd>Bernard Zabłocki, Polish minister-resident in Berlin, to King Stanisław August: political despatches in a numerical code</dd>
   <dt>Held at</dt><dd>Archiwum Główne Akt Dawnych (AGAD), Warsaw, Zbiór Popielów (zesp. 12), sygn. 13, 14, 19, 20, 21 and 423; Warsaw chancery clear copies in sygn. 372 and 373 (images on <a href="https://www.szukajwarchiwach.gov.pl/">szukajwarchiwach.gov.pl</a>)</dd>
   <dt>Cipher</dt><dd>A numerical code of words, syllables and letters</dd>
-  <dt>Record</dt><dd>Restricted Zenodo deposit with externally timestamped evidence: <a href="https://doi.org/10.5281/zenodo.24784602">10.5281/zenodo.24784602</a> (description public, files restricted). Cyphersolver catalogue 422-427, held as in progress by <a href="https://github.com/dbourdeau/cyphersolver/pull/1216">PR #1216</a>.</dd>
+  <dt>Record</dt><dd>Open evidence bundle <a href="https://doi.org/10.5281/zenodo.24849348">10.5281/zenodo.24849348</a> (5 Dec 2026); earlier restricted deposit <a href="https://doi.org/10.5281/zenodo.24784602">10.5281/zenodo.24784602</a>. Cyphersolver catalogue 422-427.</dd>
 </dl></div>
 
-<h2>Where it stands (3 December 2026)</h2>
+<h2>Update, 5 December 2026</h2>
+<p>The key is now public: keys v6.4 to v8 and every test are in Cyphersolver. Three rounds of held-out despatches were drawn, frozen and posted publicly before scoring, then measured once against the Warsaw clear copies. Key v7 passed six of six (H1). Key v8, the last version allowed, gave five validated and one split of six (H2), then twelve validated of thirteen despatches of March to October 1793 (H3: 73% to 88% of code groups give the clear copy's word). The one exception, No 334, falls short only because its clear copy stops partway. In all 52 shuffle runs of H3 the real key ranked first of 5,001. The code was still in use in October 1793.</p>
+<p>The 37 despatches of 1792 have no clear copy. Re-decoded with key v8 from blind second copies, between 75% and 92% of their words read; none reaches the 95% bar, so they stay "read in part" at best.</p>
+
+<h2>Where it stood (3 December 2026)</h2>
 <p>The key was rebuilt from pairs of cipher despatches and their Warsaw clear copies. It was then frozen and tried, unchanged, on despatches that had been held out of the build, with the clear copy as the test. On each of the eight held-out despatches, from 1790 to 1793, between 75% and 86% of the scored code groups gave the word the clear copy has. In every test the real key beat 5,000 shuffled keys and 5,000 shuffled ciphertexts at two seeds. A blind second transcription of six despatches agreed with the first on 4,323 of 4,413 code groups (98.0%).</p>
 <p>The key also gives a value to most groups of the 37 despatches of February to December 1792 that have no surviving clear copy. Those are first readings, with every gap and guess marked, and they are not published here.</p>
 <p>So this is a key recovered in part and tested, not a finished reading: about one group in five still fails on unseen text.</p>
 
-<h2>Why the key is held back</h2>
-<p>Dr Stanisław Szachno solved fourteen keys of Stanisław August's period in 1937 (reported in <em>Archeion</em> 16, p. 156), and they are not listed in print. No decipherment of this code was found online: Cyphersolver, DECODE, AGAD's inventories and key units, and over a thousand scans of Zabłocki's own units were searched. But a paper copy of Szachno's work could exist. AGAD and the Princes Czartoryski Library were asked on 3 December 2026. The full files go to Cyphersolver once that is answered.</p>
+<h2>Prior art on paper (still open)</h2>
+<p>Dr Stanisław Szachno solved fourteen keys of Stanisław August's period in 1937 (reported in <em>Archeion</em> 16, p. 156), and they are not listed in print. No decipherment of this code was found online: Cyphersolver, DECODE, AGAD's inventories and key units, and over a thousand scans of Zabłocki's own units were searched. But a paper copy of Szachno's work could exist. AGAD and the Princes Czartoryski Library were asked on 3 December 2026. The key has since been filed in Cyphersolver; if a paper copy of an earlier solution turns up, it will be credited.</p>
 
 <h2>Credit and checks</h2>
 <p>Work by Malcolm McBratney (Brisbane) with Claude (Anthropic): transcription, key building, decoding and checks were done by AI agents directed by a person. No person has checked each record by hand. The evidence is timestamped (RFC 3161 and OpenTimestamps) and deposited at Zenodo.</p>
