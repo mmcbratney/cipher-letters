@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Close, and not close enough: the near-miss round, 5 to 7 December 2026 · Cipher Letters</title>
+<meta name="description" content="Every result from a weekend of near-miss re-reads of cipher letters (Gerlach, Ogrodzki, Ogiński, Paulmyer, Zabłocki and others): each measured once on a plan declared on Cyphersolver first. Three cleared a bar; most did not. Failures are listed with the wins.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="index.html">Cipher Letters</a>
+  <nav><a href="index.html">All letters</a><a href="method.html">Method</a><a href="about.html">About</a></nav>
+</header>
+<main>
+<p class="crumb"><a href="index.html">Cipher Letters</a> › Work in progress › December 2026</p>
+<h1>Close, and not close enough: the near-miss round, 5 to 7 December 2026</h1>
+<p class="dek">Over one weekend, a dozen near-misses were each re-read by a fresh set of AI readers and measured once, on a plan posted on Cyphersolver before any reader's output was opened. A few cleared a bar. Most did not. This page sets out every result, failures first-class beside the wins.</p>
+<div class="badges">
+  <span class="badge status">Three clears: Gerlach batch O (96.27%), Ogrodzki page B (95.74%), the joint test of the k sign (101 of 101)</span>
+  <span class="badge">Every pass declared on <a href="https://github.com/dbourdeau/cyphersolver/issues/1023">#1023</a> before scoring</span>
+  <span class="badge caveat">AI-assisted; no person has checked a passage against the images</span>
+</div>
+
+<div class="caveat-box">The bars are the project's own. <strong>Read</strong> means at least 95% of the words are read with no doubt. <strong>Read in part</strong> means at least 65%. Below that a text is <em>decoded, not read</em>. Any doubtful word counts as unread. The class of each target is Dan Bourdeau's call, made on the files; where his ruling differs from our own claim, his is shown.</div>
+
+<div class="glance"><dl>
+  <dt>Plan</dt><dd>One declared pass per item. Readers copy the signs blind from full-size crops; a token stands only where at least two readers agree, otherwise it is a hole. Keys were frozen first and never changed after a result was seen. Scores are counted once, and the first figure stays of record.</dd>
+  <dt>Readers</dt><dd>Claude models, Astra and Gemini, in different combinations for different items. Where only two outside readers were used, the agreement rate is given.</dd>
+  <dt>Record</dt><dd>Cyphersolver pull requests <a href="https://github.com/dbourdeau/cyphersolver/pull/1294">#1294</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/1297">#1297</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/1298">#1298</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/1318">#1318</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/1325">#1325</a>, <a href="https://github.com/dbourdeau/cyphersolver/pull/1326">#1326</a> and <a href="https://github.com/dbourdeau/cyphersolver/pull/1329">#1329</a>; evidence bundle <a href="https://doi.org/10.5281/zenodo.24884107">10.5281/zenodo.24884107</a> (v16, 6 Dec 2026), which does not yet hold the Paulmyer, Ogrodzki near-miss, Zabłocki follow-up or de Burgo packs.</dd>
+</dl></div>
+
+<h2>Results at a glance</h2>
+<table>
+  <tr><th>Item</th><th>Result</th><th>Class</th><th>PR</th></tr>
+  <tr><td>Gerlach, batch O (pp.171-178)</td><td>801 of 832 words = 96.27% (bar 791), after the joint k test</td><td>Read (Dan)</td><td>#1282, #1326</td></tr>
+  <tr><td>Gerlach, k sign</td><td>101 of 101 crops confirmed by all three judges; disputed sets O (21) and W (20) confirmed</td><td>Sign confirmed</td><td>#1326</td></tr>
+  <tr><td>Ogrodzki, Spa 1774, page B</td><td>337 of 352 = 95.74% (bar 335)</td><td>Page read; target stays read in part (Dan)</td><td>#1298, #1325</td></tr>
+  <tr><td>Ogrodzki, the other three pages</td><td>91.60% (556/607), 88.58% (256/289), 86.76% (308/355)</td><td>Read in part</td><td>#1298</td></tr>
+  <tr><td>Ogiński, Vienna 1772, sheet of 8 Aug</td><td>112 of 120 = 93.3% (bar 114), ranked first by the J test at both seeds</td><td>Grade B (Dan)</td><td>#1294</td></tr>
+  <tr><td>Gerlach, batch I (pp.80-89)</td><td>1,010 of 1,133 = 89.14% (bar 1,077; 67 short)</td><td>Not read</td><td>#1023</td></tr>
+  <tr><td>Zabłocki, 1792 despatches</td><td>34 of 39 pieces between 74.5% and 92.2%; none reaches 95%; the slip fails at 62.2%</td><td>No piece read in part (Dan)</td><td>#1318</td></tr>
+  <tr><td>Paulmyer, Paris 1664-65</td><td>5 of 7 passages at 75.00 to 83.33%; two at 28.57% and 56.25%</td><td>Decoded, not read (Dan)</td><td>#1297</td></tr>
+  <tr><td>Ogiński, four fresh blocks</td><td>80.8% to 90.0% strict, but the J test ranked them 9th to 2,529th</td><td>Fail</td><td>#1023</td></tr>
+</table>
+
+<h2>The wins</h2>
+<h3>Gerlach: the k sign confirmed, and batch O read</h3>
+<p>The 5 December recheck of the eight new signs in Gerlach's cipher book had confirmed four and not confirmed four, one of which was k. On 6 December a joint blind test put the disputed readings to three AI judges. The 101 crops were 41 disputed ones (21 in batch O, 20 in batch W) and 60 controls (42 and 18) whose answer was known, and the rule was fixed in advance: batch O gets its words back only if at least 17 of 21 are confirmed, and W only if at least 16 of 20, by a two-of-three verdict. All three judges got all 101 right. Batch O's score went back to 801 of 832 words (96.27%), and Dan recorded it as read. That makes three sections of fifteen at the 95% bar: pp.70-79, the last part of pp.155a-160, and now pp.171-178. The signs z, x and u are still unconfirmed.</p>
+
+<h3>Ogrodzki to Psarski at Spa, 1774: four pages up, one over the line</h3>
+<p>The first readings of the four test pages sat just under the 65% line (68.8, 61.9, 64.3 and 67.5%). The key was unchanged. What changed was the transcription: three readers working apart, a token standing only where two agreed. All four pages cleared 65% (86.76, 94.89, 91.60 and 88.58%). Page B was then scored by the project's own judge and reads 337 of 352 words (95.74%). That is only two words over the bar of 335, and a count in which the contested calls go the other way gives 326 of 352 (92.6%); both figures are disclosed in the pull request. A second pull request (#1325) restored line endings that a Windows setting had stripped from 13 score files, so that every manifest hash matches again. Dan recorded page B as read and the target as read in part.</p>
+
+<h3>Ogiński in Vienna, 1772: one sheet, two words short</h3>
+<p>The French number code was rebuilt from the code alone, frozen, and tried once on four sheets it had never seen. The sheet of 8 August 1772 (No 32) reads 112 of 120 words (93.3%) and ranked first on the J statistic at both seeds. The bar is 114, so it is two words short. The other three sheets scored 79.2, 59.2 and 61.7% and failed. A second round on four fresh blocks, with the key unchanged and three readers, gave 80.8 to 90.0% on the strict count, but the J statistic ranked the real key 9th to 2,529th among its shuffles. We think the J test saturates on short windows; that is a limit of the test, not a reason to count the blocks as passed, and they are recorded as failed. Dan graded the one sheet B.</p>
+
+<h2>Close, and held back</h2>
+<h3>Gerlach pp.80-89 (batch I)</h3>
+<p>A first outside-reader pass on six sections (G, I, J, K, N and P4) failed everywhere, with none reaching 65%: 44.81, 52.43, 51.00, 50.93, 55.43 and 63.48%. The two readers, Gemini and Astra, agreed on only 25,380 of 32,407 sign positions (78.3%). The figures of record are unchanged. For batch I an amended pass with fresh Gemini and Astra readings then scored 1,010 of 1,133 words (89.14%). That clears the 65% line comfortably but is 67 words short of the 95% bar, and it will not be re-run without a new declared pass and a third reader.</p>
+
+<h3>Zabłocki's 1792 despatches</h3>
+<p>A second fully blind pass, with eight fresh readers working one batch each, put 34 of the 39 despatches between 74.5% and 92.2%; none reached 95%. The slip (No 298) failed at 62.2%, and four pieces (271, 272, 289 and 291) failed the pre-read lint and were not read. One decoy batch scored 61.9% when it should have scored nothing, so one batch was re-read by a fresh reader (the decoy fell to 0.0%; the first figures stay of record). Three other decoys scored 45 to 47%, because readers left whole key words unbracketed, so the counter overstates real understanding, and that is disclosed in the pull request. Dan ruled that no piece counts as read in part, and dropped the pooled share, which we had withdrawn ourselves.</p>
+
+<h3>Paulmyer and Petkum, Paris 1664-65</h3>
+<p>Three readers, a word counted only where two agreed. Five of seven passages came out between 75.00 and 83.33%; two fell short (28.57 and 56.25%). None reached 95%. Our evidence email called this "read in part". Dan ruled the seven passages stay <em>decoded, not read</em>, so that wording overstated it and is corrected here.</p>
+
+<h2>Failed and closed</h2>
+<ul>
+  <li><strong>Bonde, later despatches, 1676-78:</strong> the figure of record is 384 of 603 words (63.68%), eight words under the 65% line. A fresh pass by outside readers gave 127 of 603 (21.06%) and is closed.</li>
+  <li><strong>Magdeburg 1647, f.5 and f.6v:</strong> 22 of 54 and 29 of 82 with outside readers. The earlier near-misses (51 of 54 and 77 of 82) each sat one unit under the bar, but the readable ceiling of f.6v is 76 against the 78 needed, so it cannot clear it on these images. A separate pass on 28 frames of the filter-parked pages failed everywhere, with the best at 27.9%.</li>
+  <li><strong>Capponi:</strong> doc 8 scored 40.96% and is closed; doc 14, family B, failed a ciphertext-only test (rank 14 of 19).</li>
+  <li><strong>Giulio de' Medici, 1522:</strong> not first. Mark Vladimir Prizmic published a ciphertext-only solution on 14 November 2026 (Zenodo 10.5281/zenodo.24233417). Work stopped.</li>
+  <li><strong>Rosenkrantz, 1629:</strong> nothing usable for the first code. A letter of 5 April 1629 mentions an enclosed alphabet, a lead for the second code only.</li>
+  <li><strong>Charisius, 1655:</strong> neither key opens the test image (readable ceilings 14.5% and 3.6%).</li>
+  <li><strong>Duncan, 1730 (Gelders Archief):</strong> the key volume (a name list, number lists and a printed table, 193 entries in six parts) was transcribed and frozen first. The first pass failed: the supplement pairs do not open the digit runs (82 of 153 in range, no words). A sister volume, inv. 125, carries the same cover names in Dutch letters but only gloss-type material, so it is parked.</li>
+  <li><strong>Enigma, message RXPSB:</strong> a corrected text from Crypto Cellar (4 December) reopened it. A crib attack over all 60 wheel orders failed, and a ciphertext-only search over 93.98% of configurations was null. No break.</li>
+</ul>
+
+<h2>Handed to Dan to test</h2>
+<p>For de Burgo (Maximilian's court, 1514) the only key is Dan Bourdeau's own, committed on 27 October 2026, so it is not ours to score. We built a blind pack of the 1514 letter (24 files, both hash lists matched), offered it on <a href="https://github.com/dbourdeau/cyphersolver/issues/1319">#1319</a>, and Dan accepted it as a blind test of his key (pull request #1329). A Gemini transcription of the pack was frozen unread and stamped; it is disclosed that Gemini may have viewed altered copies of the first images in its first minute. A search of the sister letters found that two unread pieces are the originals of deciphered duplicates, so they add no new text.</p>
+
+<h2>What these results do and do not show</h2>
+<p>The method that worked, a frozen key and independent readers agreeing before a word counts, lifted Ogrodzki from the high 60s to the high 80s and 90s with no change to the key. The same method failed on Gerlach with two outside readers and on Magdeburg, where the images themselves are the limit. None of these readings has been checked against the images by a person, and the J statistic for Ogiński shows that a test can fail a sheet that reads well. The pull requests carry every file.</p>
+
+<h2>Credit and checks</h2>
+<p>Work by Malcolm McBratney (Brisbane) with Claude (Anthropic), using Astra and Gemini as outside readers. Classes and corrections are Dan Bourdeau's, from his review of each pull request. Timestamps (RFC 3161 and OpenTimestamps) and file hashes are in the pull requests and the Zenodo bundle. The checks were done with AI tools and no person checked each record by hand.</p>
+</main>
+<footer class="site">Cipher Letters · Malcolm McBratney, Brisbane, with Claude (Anthropic) · Text CC BY 4.0 · The checks were done with AI tools and no person checked each record by hand.</footer>
+</body>
+</html>

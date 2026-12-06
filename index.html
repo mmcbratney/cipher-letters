@@ -15,7 +15,7 @@
 <main>
 <h1>Cipher Letters</h1>
 <p class="dek">Letters written in cipher, mostly early modern, worked on in October and November 2026, all but one by Malcolm McBratney (Brisbane) working with Claude, an AI model; the Ridolfi letter of 1646 is Brice Dudout's reading. Nineteen were checked and merged in <a href="https://github.com/dbourdeau/cyphersolver">Cyphersolver</a>, with the rest of the Gerlach book decoded but not yet read.</p>
-<p class="legend">Last updated 4 December 2026.</p>
+<p class="legend">Last updated 7 December 2026.</p>
 <div class="caveat-box">None of these letters is fully read as a whole: each is <strong>read in part</strong> or less (one document inside them, the VOC letter of 25 December 1623, reaches the 95% bar on its own, at 53 of 54 words): the figure on each card is the share actually read, with every doubtful word counted as unread. The reading was done by AI models directed by a person; the Cyphersolver maintainer's review is the main outside check, and many of the integration reruns made for him were done by AI agents (each page says who checked what). See <a href="method.html">Method</a>.</div>
 <h2>Letters read in part (checked and merged in Cyphersolver)</h2>
 <div class="cards">
@@ -44,15 +44,20 @@
 <div class="cards">
 <a class="card" href="zablocki-1789.html"><span class="yr">1789-1793 · Berlin to Warsaw</span><h3>The King&#x27;s man in Berlin: Bernard Zabłocki&#x27;s cipher despatches to Stanisław August, 1789-1793</h3><p>A numerical code rebuilt by us from the Warsaw chancery&#x27;s clear copies and tested on three pre-registered rounds of despatches kept out of the build; it holds to October 1793.</p><span class="st">Key public · held-out rounds H1 6/6, H2 5 of 6, H3 12 of 13 validated</span></a>
 </div>
+<h2>Work in progress: the near-miss round</h2>
+<p>Every re-read of a near-miss from 5 to 7 December 2026, wins and failures together.</p>
+<div class="cards">
+<a class="card" href="near-miss-round-dec2026.html"><span class="yr">5 to 7 December 2026 · Gerlach, Ogrodzki, Ogiński, Paulmyer, Zabłocki and others</span><h3>Close, and not close enough: the near-miss round</h3><p>Three clears (Gerlach batch O 96.27%, Ogrodzki page B 95.74%, the k sign 101 of 101) and a long list of near-misses and failures, each measured once on a plan declared first.</p><span class="st">Results and Dan's rulings</span></a>
+</div>
 <h2>Other work, below our own bar</h2>
 <p>Filed and checked in Cyphersolver, but decoded rather than read, or in progress. No write-up yet.</p>
 <ul>
 <li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/corsi1513">Corsi letters, 1513-14</a>: Three letters decoded, not read; the key came from a decipherment in the same file (doc. 627).</li>
-<li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/magdeburg1647">Magdeburg 1647 documents</a>: Document No. 29 and three slips decoded, not read; f.5 51/54 and f.6v 77/82, each one unit under the bar.</li>
-<li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ogrodzki1774">Ogrodzki to Psarski at Spa, 1774</a>: the key identified (the Spa key card, AGAD ZbPop 454) and catalogue 434 corrected; decoded, not read.</li>
-<li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/oginski1772">Ogiński in Vienna, 1772</a>: the right key card identified (AGAD ZbPop 454, scan 13); one of eight held-out letters passes; not read.</li>
+<li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/magdeburg1647">Magdeburg 1647 documents</a>: Document No. 29 and three slips decoded, not read; f.5 51/54 and f.6v 77/82 each sit one unit under the bar, but a blind re-read with outside readers failed (22/54 and 29/82) and the f.6v ceiling is 76 of the 78 needed.</li>
+<li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ogrodzki1774">Ogrodzki to Psarski at Spa, 1774</a>: the key identified (the Spa key card, AGAD ZbPop 454) and catalogue 434 corrected; a fresh blind pass scored four pages at 86.76, 94.89, 91.60 and 88.58%, and page B reads 337 of 352 (95.74%): the target is read in part (PRs #1298, #1325).</li>
+<li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/oginski1772">Ogiński in Vienna, 1772</a>: the right key card identified (AGAD ZbPop 454, scan 13); one of eight held-out letters passes, the sheet of 8 August 1772 at 112 of 120 (93.3%, two words under the bar; graded B); four fresh blocks failed on the J test (PR #1294).</li>
 <li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/jablonowski1791">Jabłonowski, Berlin 1791</a>: System B key; blind pairs 69.8% (one pair under 65%); content already known from a Warsaw clear copy.</li>
-<li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/petkum1665">Paulmyer passages and key v7, Paris 1664-65</a>: Passages decoded, not read; key v7 from contemporary glosses; Brice Dudout&#x27;s held-out test of it on fresh glossed leaves gave 0.881 against 0.324 for the best control (his PR #776).</li>
+<li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/petkum1665">Paulmyer passages and key v7, Paris 1664-65</a>: Passages decoded, not read (five of seven passages at 75 to 83% on a blind re-read, none at 95%; PR #1297); key v7 from contemporary glosses; Brice Dudout&#x27;s held-out test of it on fresh glossed leaves gave 0.881 against 0.324 for the best control (his PR #776).</li>
 <li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/renard1549">Renard to Charles V, Paris 1549 (Vienna original)</a>: The Vienna original with its contemporary decipherment, compared with Ivan Sourvillo&#x27;s reading of the Modena copy.</li>
 <li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/milan1494">Niccolini, Pavia 1492-93</a>: Four short passages tried with the 1494 Milan embassy key: attempted, not read (PR #797).</li>
 <li><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/heespen1676">Heespen and Baudissin, Bremen 1675-76</a>: Key rebuilt from contemporary glosses; the one bare passage decoded, not read.</li>
