@@ -1,6 +1,6 @@
 # Cipher Letters
 
-Write-ups of cipher letters (1537-1885) worked on in October and November 2026 by Malcolm McBratney (Brisbane) working with Claude (Anthropic), each first filed in [Cyphersolver](https://github.com/dbourdeau/cyphersolver): fifteen checked and merged, four submitted and under review (marked so on their pages). Last updated 27 Nov 2026. The Ridolfi letter of 1646 is Brice Dudout's reading, written up with his credit first.
+Write-ups of cipher letters (1537-1885) worked on in October and November 2026 by Malcolm McBratney (Brisbane) working with Claude (Anthropic), each first filed in [Cyphersolver](https://github.com/dbourdeau/cyphersolver): nineteen checked and merged, with the rest of the Gerlach book decoded but not yet read. Evidence bundle: Zenodo 10.5281/zenodo.24905956 (v17, 7 Dec 2026). Last updated 9 Dec 2026. The Ridolfi letter of 1646 is Brice Dudout's reading, written up with his credit first.
 
 Site: https://mmcbratney.github.io/cipher-letters/
 
