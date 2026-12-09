@@ -5,3 +5,6 @@ Write-ups of cipher letters (1537-1885) worked on in October and November 2026 b
 Site: https://mmcbratney.github.io/cipher-letters/
 
 Every figure comes from the merged Cyphersolver files, or from the open pull request for pages marked under review. No archive images are copied; pages link to the archives' records. Text CC BY 4.0.
+
+
+Updated 9 Dec 2026: added all-ciphers.html (every cipher by result) and a plain-words Gerlach explanation; Gerlach status corrected to 3 of 15 sections at the 95% bar.
