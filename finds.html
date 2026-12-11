@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Other finds and checks (not ciphers) · Cipher Letters</title>
+<meta name="description" content="Work from the same AI-assisted project that is not a cipher: OEIS number-sequence results awaiting review, tests of reading methods, and this week's honest nulls.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="index.html">Cipher Letters</a>
+  <nav><a href="index.html">All letters</a><a href="all-ciphers.html">All ciphers</a><a href="finds.html">Other finds</a><a href="method.html">Method</a><a href="about.html">About</a></nav>
+</header>
+<main>
+<p class="crumb"><a href="index.html">Cipher Letters</a> › Other finds and checks</p>
+<h1>Other finds and checks (not ciphers)</h1>
+<p class="dek">The same project also tries AI tools on number sequences, lost sites and old records. This page lists that work, failed tests and nulls included. Last updated 11 December 2026.</p>
+<div class="caveat-box">AI-assisted. The programs, readings and checks were made by Claude (Anthropic) models directed by Malcolm McBratney. <strong>Nothing here is accepted by the OEIS or by any record holder yet</strong>, and nothing here is called a find: each line says whether it is a result waiting for review, a test of a method, or a null. No site coordinates are given.</div>
+
+<h2>1. Maths: OEIS sequences</h2>
+<p>The <a href="https://oeis.org/">OEIS</a> (On-Line Encyclopedia of Integer Sequences) takes new terms, comments and proofs only after its editors review them. <strong>None of the items below is accepted yet. The round 3 programs, logs and proof checks are deposited on Zenodo: <a href="https://doi.org/10.5281/zenodo.25084620">10.5281/zenodo.25084620</a>.</strong> Every value was computed by two independent programs; no person checked each value by hand.</p>
+<table>
+  <tr><th>Item</th><th>What</th><th>Status</th></tr>
+  <tr><td><a href="https://oeis.org/A375007">A375007</a></td><td>A comment with a reduction argument and a new row of its table (10^9, 2637)</td><td>Submitted on 11 Dec 2026, awaiting review (revision #10, status "proposed" on the <a href="https://oeis.org/history?seq=A375007">history page</a>). Not accepted.</td></tr>
+  <tr><td>21 new terms in 6 sequences</td><td><a href="https://oeis.org/A402203">A402203</a> a(29)-a(30) (2); <a href="https://oeis.org/A402204">A402204</a> a(28)-a(29) (2); <a href="https://oeis.org/A403325">A403325</a> a(16) (1); <a href="https://oeis.org/A403328">A403328</a> a(16)-a(21) (6); <a href="https://oeis.org/A398794">A398794</a> a(30)-a(33) (4); <a href="https://oeis.org/A403329">A403329</a> a(16)-a(21) (6). 2 + 2 + 1 + 6 + 4 + 6 = 21.</td><td>Prepared, not filed. Two (A398794, A403329) wait until other people's drafts on those entries are decided.</td></tr>
+  <tr><td>5 proofs of conjectures</td><td><a href="https://oeis.org/A397588">A397588</a>: a(n) is odd if and only if n is a power of 2. <a href="https://oeis.org/A394407">A394407</a>: every prime other than 3 is a term. <a href="https://oeis.org/A394815">A394815</a>: every term is divisible by 36. <a href="https://oeis.org/A394399">A394399</a>: every term is twice a square. <a href="https://oeis.org/A394757">A394757</a>: the prime gcd is always 2 or 3, every term is divisible by 18, and the sequence is the two above joined.</td><td>Each proof was read line by line by a separate AI reader that saw only the entry text and the proof: 5 of 5 OK, no gaps found. Not filed. A proof check by an AI reader is not a referee's check.</td></tr>
+  <tr><td><a href="https://oeis.org/A365339">A365339</a></td><td>The conjecture a(n) = pi(n) + 64 checked for every n from 31,957 to 2,000,000,000 by two separate C programs: 0 mismatches</td><td>Prepared, not filed. A check to a bound is not a proof.</td></tr>
+  <tr><td>Earlier package (10 Dec 2026)</td><td>New terms, checked bounds and one proof (<a href="https://oeis.org/A394694">A394694</a>, giving <a href="https://oeis.org/A402593">A402593</a> a(48)-a(72)) for 12 sequences</td><td>Deposited on Zenodo, <a href="https://doi.org/10.5281/zenodo.25073723">10.5281/zenodo.25073723</a>. Of its 13 edits, only A375007 (above) is submitted; the OEIS page refused a second while that one is pending.</td></tr>
+</table>
+
+<h2>2. Record corrections accepted by data holders</h2>
+<p>None to report yet. Corrections to museum and herbarium records have been drafted, and some sent, but no holder's acceptance or change to a record is yet on file with a time-stamp. Accepted corrections will be listed here, by institution and count, once they are.</p>
+
+<h2>3. Methods tested (results, not finds)</h2>
+<p>Before a method is used to look for anything, it is tested on cases whose answer is already known, with the pass line fixed in advance. A pass means only that the method can be used. These working files are not yet public; each result is fixed by an RFC 3161 time-stamp (Sectigo) on a SHA-256 manifest, given here so that it can be checked when the files are published.</p>
+<table>
+  <tr><th>Test</th><th>Result</th><th>Stamp</th></tr>
+  <tr><td>Wales fort reader gate (lowland south-west Wales). A blind AI reader graded lidar and imagery crops of 4 known forts and 4 look-alikes, with no labels.</td><td><strong>PASS.</strong> Known forts graded likely: 3 of 4 (needed 3 or more). Look-alikes graded likely: 0 of 4 (needed 1 or fewer).</td><td>11 Dec 2026 03:56:34 GMT; manifest a53c7e0bf040e93d…</td></tr>
+  <tr><td>CORONA imagery gate (Middle East and North Africa). The same test on 1960s-70s CORONA satellite images (CAST, University of Arkansas, and USGS) plus current imagery: 4 published Roman and Iron Age forts and 4 look-alikes (threshing floor, walled farm, qanat line, sheepfold).</td><td><strong>PASS.</strong> Known forts likely: 3 of 4. Look-alikes likely: 0 of 4.</td><td>11 Dec 2026 07:49:45 GMT; manifest 12d416b534835c53…</td></tr>
+  <tr><td>Lloyd's Missing Vessels Books, reading method, pilot 1. A blind second reader copied 20 entries (ship, route, posting date, last report).</td><td><strong>FAIL.</strong> 14 of 20 entries matched on all four fields; the pass line was 18. All 6 misses were wording or a "[?]" on a date; no ship, date or port disagreed. Not re-scored after the fact.</td><td>11 Dec 2026 04:12:17 GMT; manifest 2102fc17e6a19e1d…</td></tr>
+  <tr><td>Lloyd's Missing Vessels Books, pilot 2. A rule for wording was frozen before a fresh 20 entries were read.</td><td><strong>PASS, on the line.</strong> 18 of 20 (pass line 18). A small sample: it shows the method is usable, not that every entry is right.</td><td>11 Dec 2026 04:20:42 GMT; manifest 160ad245829f700d…</td></tr>
+</table>
+
+<h2>4. Honest nulls this week</h2>
+<p>Tests that found nothing, one line each. Each is stamped like the tests above; none led to anything being sent.</p>
+<ul>
+  <li><strong>Tarmon West, Co. Kerry.</strong> A long "enclosure" in the national record with no map point: no matching outline on the first-edition 6-inch map, the 25-inch map or four dates of imagery. Null. <span class="tag">stamp 11 Dec 03:19:25 GMT; manifest 5585b7f252917f42…</span></li>
+  <li><strong>N17, faint nebula shells round hot stars.</strong> The reader passed its own test (20 of 20 known nebulae, 0 of 20 blank fields), but its 3 possible stars turned out to be a catalogued galaxy and two artefacts: 0 candidates. <span class="tag">stamp 11 Dec 03:25:45 GMT; manifest c2075933be143664…</span></li>
+  <li><strong>Promontory-fort retest.</strong> An earlier Irish pattern (signal towers on promontory-fort headlands) did not reappear in Scotland, 0 of 15 towers; but only 0.18 hits were expected, so the test could neither confirm nor refute it, and Northern Ireland has no signal-tower records to test. <span class="tag">stamp 11 Dec 04:39:52 GMT; manifest 3dca5c07e7e666bc…</span></li>
+  <li><strong>Norway and Czechia fort-name pointers.</strong> 0 of 7 survive: the 4 in Norway are not sites (natural ridges or farm names), and the 3 in Czechia are already known (a castle ruin and two early modern earthworks). The reader's own test was weak, so these were pointers only. <span class="tag">stamps 11 Dec 07:59:36 and 08:01:20 GMT; manifests 6e8dd3d95115b1f5…, 7f4e2f25941e4ee1…</span></li>
+  <li><strong>Lloyd's missing ships against US unidentified wrecks.</strong> 46 ships posted missing, matched by a frozen rule with 2,897 unidentified charted wrecks on the US Atlantic and Gulf coasts: 8,331 pairs, and shuffled pairings give the same count. No better than chance; 0 strong matches. <span class="tag">stamp 11 Dec 08:34:55 GMT; manifest e217ffc047f9eb4b…</span></li>
+</ul>
+
+<h2>Sources</h2>
+<ol class="refs">
+  <li>OEIS entries as linked above; package of 10 Dec 2026: Zenodo <a href="https://doi.org/10.5281/zenodo.25073723">10.5281/zenodo.25073723</a>.</li>
+  <li>OEIS round 3 (21 terms, A365339 check, 5 proofs): working folder stamped 11 Dec 2026 05:07:54 GMT, manifest 66d91827623fb4d4…; A365339 check 05:07:25 GMT, manifest 0d9c91cd204a12df…; independent proof reading 07:49:19 GMT, manifest 716d3373b721e597…. Not yet public.</li>
+  <li>Cipher work is on <a href="all-ciphers.html">All ciphers</a>; its evidence bundle is Zenodo <a href="https://doi.org/10.5281/zenodo.25078815">10.5281/zenodo.25078815</a> (v18).</li>
+</ol>
+</main>
+<footer class="site">Cipher Letters · Malcolm McBratney, Brisbane, with Claude (Anthropic) · Text CC BY 4.0 · Checked with AI tools; no person checked each record by hand.</footer>
+</body>
+</html>

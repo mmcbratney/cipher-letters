@@ -16,6 +16,7 @@
 <p class="crumb"><a href="index.html">Cipher Letters</a> › Stockholm, Riksarkivet › 1676-1677</p>
 <h1>Turn your arms on Denmark: Carl Bonde and Nils Lillieroot to Louis XIV, 6/16 October 1676</h1>
 <p class="dek">The Swedish envoys in Paris press Louis XIV to turn on Denmark, send help to Sweden and pay an extraordinary subsidy. With it, Bonde's Swedish despatch to Charles XI of 24 Nov/4 Dec 1677 in the same table. Read in part. The key was rebuilt from the Swedish chancery's decipherment of an earlier despatch, and finished from context.</p>
+<p><strong>Update, 11 December 2026.</strong> A sister letter in the same table is now in the record: Bonde to Bengt Oxenstierna, 28 Jul/7 Aug 1676 (a001). Its one cipher sentence, 82 numbers, reads 12 of 12 cipher words, as the maintainer counted it; it is not pooled into the 570 of 794 above, and the target stays read in part. The clear Swedish round the cipher is now transcribed in full: a blind second reader agrees on 636 of 657 characters (96.80%) in the sentences either side of the cipher. Daniel Bourdeau merged both and added a credit for the a001 work. See <a href="#a001">the a001 letter</a> below; PRs <a href="https://github.com/dbourdeau/cyphersolver/pull/1779">#1779</a> (taken in through round 36) and <a href="https://github.com/dbourdeau/cyphersolver/pull/1797">#1797</a> (merged 11 Dec 2026).</p>
 <div class="badges">
   <span class="badge status">Read in part: 570 of 794 words (0.718)</span>
   <span class="badge">Key recovered from adjacent plaintext</span>
@@ -28,7 +29,7 @@
   <dt>Held at</dt><dd>Riksarkivet, Stockholm, Diplomatica Gallica, SE/RA/2105/I/A/24/54, "Envoyén Carl Bonde, Brev till Kungl. Maj:t 1674-1678" (image series R0003797)</dd>
   <dt>Cipher</dt><dd>Homophonic substitution on numbers, one number a letter, with word codes; the memorial has 4,302 cipher numbers (96 cut at the gutter)</dd>
   <dt>Read</dt><dd>Memorial, nine held-out pages: 546 of 764 words (71.47%). Despatch of 1677: 24 of 30 words (80.00%). Together 570 of 794 (71.79%).</dd>
-  <dt>Record</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bonde1676">Cyphersolver, targets/bonde1676</a> (PRs #486, #485, #525; issues #453, #476; catalogue 2317); maintainer's write-up: <a href="https://cyphersolver.com/bonde1676.html">bonde1676</a></dd>
+  <dt>Record</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bonde1676">Cyphersolver, targets/bonde1676</a> (PRs #486, #485, #525; a001 in <a href="https://github.com/dbourdeau/cyphersolver/pull/1779">#1779</a> and <a href="https://github.com/dbourdeau/cyphersolver/pull/1797">#1797</a>; issues #453, #476; catalogue 2317); maintainer's write-up: <a href="https://cyphersolver.com/bonde1676.html">bonde1676</a></dd>
 </dl></div>
 
 <figure class="leaf">
@@ -107,6 +108,15 @@
 <p>A unit is a word of the plaintext, read only if every sign gives its frozen value and the word is spelt. Codes, numerals cut at the gutter, unvalued and weak values and emended words never count. On the nine held-out pages 94.7% of cipher numbers (3,407 of 3,599) carry a letter value, of which 56.5% come from the gloss and 43.5% from context. In the despatch, 58 of the 149 numbers inside the read words come from context, and 22 of the 24 read words use at least one context value.</p>
 <p>Ten more Bonde despatches of 1676-1678 were decoded with later states of the key and are in the folder, each counted on its own. One, 12/22 Aug 1676, reads at 494 of 705 (70.07%), but Wimarson (1903) already paraphrases its substance, except the Feuquières passage. The other nine are under the contributor's 65% line: decoded, not read.</p>
 
+<h2 id="a001">The a001 letter: Bonde to Bengt Oxenstierna, 28 July/7 August 1676</h2>
+<p>A Swedish letter from Bonde to Bengt Oxenstierna, with four bare cipher lines (82 numbers, one sentence) inside clear text and no gloss. It was decoded with the same table and filed as a sister letter (PR <a href="https://github.com/dbourdeau/cyphersolver/pull/1779">#1779</a>).</p>
+<ul>
+  <li><strong>Reading:</strong> 12 of 12 cipher words read, by the maintainer's count. The decode has no word breaks, so the reading supplies them, and 30 of the 82 numbers carry values found from context. It is too short to count for much, and it is kept out of the 570 of 794 above.</li>
+  <li><strong>Blind second transcription:</strong> 82 of 82 numbers the same.</li>
+  <li><strong>Clear text:</strong> the clear Swedish of the whole letter is now transcribed (PR <a href="https://github.com/dbourdeau/cyphersolver/pull/1797">#1797</a>, merged 11 Dec 2026). A blind second reader agrees on 636 of 657 characters (96.80%) in the sentences either side of the cipher, and on 517 of 535 (96.64%) counting letters only. In the maintainer's words, the transcription does not change the reading of the cipher but settles its context: "thereby" most likely means the Nijmegen peace work in Oxenstierna's hands.</li>
+  <li><strong>What was known:</strong> the letter likely repeats matter already summarised by Wimarson (1903), so its substance is not claimed as new.</li>
+</ul>
+
 <h2>What remains uncertain</h2>
 <ul>
   <li>Word codes 240, 245, 267, 324, 463 and 314 are not read (senses from context only). 314 = Danmarck by the 1675 gloss, but counted not read by rule.</li>
@@ -120,7 +130,7 @@
 </ul>
 
 <h2>Who did what</h2>
-<p>The key's base is the Swedish chancery's interlinear decipherment of Bonde's despatch of 11/21 Nov 1675; later chancery glosses of 1676-1677 gave values of key v9. Malcolm McBratney (Brisbane) contributed the work, with Claude (Anthropic) sessions surveying the volume, transcribing, rebuilding the key, reading, translating and checking. The integration checks were made by an AI agent for the maintainer, Daniel Bourdeau; the memorial and the 1677 despatch were joined as one entry at integration, and the further despatches were filed here at his request. Brice Dudout (issue #629, with AI agents) identified images 113 right and 114 left as one letter of November 1675 in a second code, deciphered by its period gloss; that letter is not part of this key.</p>
+<p>The key's base is the Swedish chancery's interlinear decipherment of Bonde's despatch of 11/21 Nov 1675; later chancery glosses of 1676-1677 gave values of key v9. Malcolm McBratney (Brisbane) contributed the work, with Claude (Anthropic) sessions surveying the volume, transcribing, rebuilding the key, reading, translating and checking. The integration checks were made by an AI agent for the maintainer, Daniel Bourdeau; the memorial and the 1677 despatch were joined as one entry at integration, and the further despatches were filed here at his request. Brice Dudout (issue #629, with AI agents) identified images 113 right and 114 left as one letter of November 1675 in a second code, deciphered by its period gloss; that letter is not part of this key. The a001 letter and its clear text were filed by the same contributor with Claude sessions; the maintainer added its credit at merge.</p>
 <div class="caveat-box">Claude sessions did the transcriptions, the key, the reading and the translations; the second transcriptions and the image checks at integration were also made by AI agents. No person has compared any transcription with the images.</div>
 
 <h2>Sources</h2>
@@ -128,6 +138,8 @@
   <li>Riksarkivet, Stockholm, Diplomatica Gallica, SE/RA/2105/I/A/24/54 (R0003797): <a href="https://sok.riksarkivet.se/bildvisning/R0003797_00321">viewer, image 321</a> and following; <a href="https://sok.riksarkivet.se/bildvisning/R0003797_00102">image 102</a> (the 1675 chancery gloss); <a href="https://lbiiif.riksarkivet.se/arkis!R0003797/manifest">IIIF manifest</a>.</li>
   <li>Cyphersolver, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bonde1676">targets/bonde1676</a>: transcriptions, keys, readings, translations, counts and checks.</li>
   <li>Cyphersolver write-up: <a href="https://cyphersolver.com/bonde1676.html">bonde1676</a>.</li>
+  <li>Cyphersolver PRs <a href="https://github.com/dbourdeau/cyphersolver/pull/1779">#1779</a> (a001 letter) and <a href="https://github.com/dbourdeau/cyphersolver/pull/1797">#1797</a> (a001 clear text).</li>
+  <li>Evidence bundle, all cipher items as on Cyphersolver main: Zenodo <a href="https://doi.org/10.5281/zenodo.25078815">10.5281/zenodo.25078815</a> (v18, 11 Dec 2026).</li>
 </ol>
 </main>
 <footer class="site">Cipher Letters · Malcolm McBratney, Brisbane, with Claude (Anthropic) · Text CC BY 4.0 · Archive images are shown under each archive's own licence, named in each caption. · The checks were done with AI tools and no person checked each record by hand.</footer>
