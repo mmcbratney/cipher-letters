@@ -1,6 +1,6 @@
 # Cipher Letters
 
-Write-ups of cipher letters (1537-1885) worked on in October and November 2026 by Malcolm McBratney (Brisbane) working with Claude (Anthropic), each first filed in [Cyphersolver](https://github.com/dbourdeau/cyphersolver): nineteen checked and merged, with the rest of the Gerlach book decoded but not yet read. Evidence bundle: Zenodo 10.5281/zenodo.25078815 (v18, 11 Dec 2026; all versions 10.5281/zenodo.24210369). Last updated 11 Dec 2026. The Ridolfi letter of 1646 is Brice Dudout's reading, written up with his credit first.
+Write-ups of cipher letters (1537-1885) worked on in October and November 2026 by Malcolm McBratney (Brisbane) working with Claude (Anthropic), each first filed in [Cyphersolver](https://github.com/dbourdeau/cyphersolver): nineteen checked and merged, with the rest of the Gerlach book decoded but not yet read. Evidence bundle: Zenodo 10.5281/zenodo.25078815 (v18, 11 Dec 2026; all versions 10.5281/zenodo.24210369). Last updated 12 Dec 2026. The Ridolfi letter of 1646 is Brice Dudout's reading, written up with his credit first.
 
 Site: https://mmcbratney.github.io/cipher-letters/
 
@@ -10,3 +10,5 @@ Every figure comes from the merged Cyphersolver files, or from the open pull req
 Updated 9 Dec 2026: added all-ciphers.html (every cipher by result) and a plain-words Gerlach explanation; Gerlach status corrected to 3 of 15 sections at the 95% bar.
 
 Updated 11 Dec 2026: Bonde sister letter a001 and its clear text (PRs #1779, #1797, merged); Gerlach source text: first identified by Gilles Maranda (Zenodo 23949770, 4 Nov 2026); our PR #1832 adds supporting counts; evidence links moved to Zenodo v18; counts on Cyphersolver main (30 items: 1 complete, 22 read in part, 7 not read); new page finds.html (other finds and checks, not ciphers).
+
+Updated 12 Dec 2026: new page mazzini-1859.html (Mazzini cipher postscript of 1859, decoded, not read; PR #1935, under review); quemnovit-1627.html notes that Brice Dudout's independent key confirms key B (PR #1785, merged 11 Dec 2026); finds.html adds eleven results filed on Zenodo on 11-12 Dec 2026 (three maths, eight old measurements rechecked), each filed, not peer reviewed.

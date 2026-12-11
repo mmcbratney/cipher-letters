@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Addresses, if you did not have them: Mazzini's cipher postscript of [November] 1859 · Cipher Letters</title>
+<meta name="description" content="A 76-figure verse-book cipher at the end of a Mazzini letter of late 1859 (Edizione Nazionale vol. 65 p. 216), decoded with the Inferno key the edition's own editors name. Decoded, not read: 33 of 62 letters on the first pass. Submitted, under review at Cyphersolver (PR #1935).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="index.html">Cipher Letters</a>
+  <nav><a href="index.html">All letters</a><a href="all-ciphers.html">All ciphers</a><a href="finds.html">Other finds</a><a href="method.html">Method</a><a href="about.html">About</a></nav>
+</header>
+<main>
+<p class="crumb"><a href="index.html">Cipher Letters</a> › Edizione Nazionale, vol. 65 › 1859</p>
+<h1>Addresses, if you did not have them: Giuseppe Mazzini's cipher postscript of [November] 1859</h1>
+<p class="dek">Mazzini ends a letter of late 1859 with "Indirizzi. se non li aveste." and then 76 figures in his verse-book cipher. The printed edition gives no reading of them. Decoded here with the key the edition's own editors name for another letter of the same year: the first lines of Dante's Inferno. On the first pass the decode falls under our own 65% line, so it is filed as <strong>decoded, not read</strong>.</p>
+<div class="badges">
+  <span class="badge status">Decoded, not read: 33 of 62 letters on the first pass (0.532)</span>
+  <span class="badge">Key named by the edition's editors; not our discovery</span>
+  <span class="badge">Submitted, under review at Cyphersolver (<a href="https://github.com/dbourdeau/cyphersolver/pull/1935">PR #1935</a>, filed 12 Dec 2026)</span>
+  <span class="badge caveat">AI-assisted; no person has checked the transcription, the key or the reading</span>
+</div>
+
+<div class="glance"><dl>
+  <dt>Letter</dt><dd>The unnumbered end of a letter of late 1859 signed "Giuseppe"; its clear text mentions the meeting of 30 October, D[olfi] and Bol[ogna]. Recipient not identified here.</dd>
+  <dt>From</dt><dd>Giuseppe Mazzini</dd>
+  <dt>Printed in</dt><dd><em>Scritti editi ed inediti di Giuseppe Mazzini</em> (Edizione Nazionale), vol. 65 = Epistolario vol. XXXVIII (1859), Imola: Galeati, p. 216. Scan: <a href="https://archive.org/details/scrittieditiedin65mazz/page/n231/mode/1up">Internet Archive, scrittieditiedin65mazz, leaf n231</a>. The title-page year was not read from the image.</dd>
+  <dt>Cipher</dt><dd>Mazzini's verse-book cipher: a Roman numeral names a line of a key poem, and each Arabic number is a letter's place in that line. 76 figures: 14 line numerals and 62 letter positions, with the clear words "tutti" and "etc." inside the passage</dd>
+  <dt>Read</dt><dd>First pass, the figure of record: 33 of 62 letters (0.532), under our 65% line. Secondary reading with two key emendations: 52 of 62 (0.839), not a test</dd>
+  <dt>Record</dt><dd>Cyphersolver <a href="https://github.com/dbourdeau/cyphersolver/pull/1935">PR #1935</a>, target mazzini1859_lugano: open, under review. Not yet on Cyphersolver's main branch.</dd>
+</dl></div>
+
+<h2>What is new and what was known</h2>
+<p>The key is not ours. On p. 192 of the same volume the editors print a footnote to another cipher letter of 1859: "Avverte il Valeggia che la chiave di queste cifre era nei primi otto versi dell'<em>Inferno</em>" (Valeggia notes that the key to these figures was in the first eight lines of the Inferno). The footnote also gives the plain text of that letter.</p>
+<p>What this work adds: a census of numeric cipher passages in the 57 Epistolario volumes on the Internet Archive, which turned up the bare passage on p. 216; the application of the Inferno key to it; the tests below; and a reading with every hole marked.</p>
+<p>Prior-art search (11-12 Dec 2026): the DECODE database (0 records for Mazzini or Lugano, with a working positive control) and Cyphersolver (0 issues and 0 pull requests on Mazzini). Nothing found. Not searched: HathiTrust and Google Books phrase searches, and the Domus Mazziniana catalogue. Not finding a reading is not proof that none exists.</p>
+
+<h2>What it says</h2>
+<div class="decoded">
+  <h4>Decoded</h4>
+  <div class="row"><span class="k">First pass</span><span class="ci">marianasimoniaseaszappacaterinabro | iaearauareelchiccv | itdrri | (tutti) asie (etc.)</span></div>
+  <div class="row"><span class="k">Reading of record</span><span class="pl">Mariana Simoni [...] Zappa, Caterina Bro[...] [...] | [...] | tutti [...] etc.</span></div>
+  <div class="row"><span class="k">Secondary (key v1.1)</span><span class="pl">Mariana Simoni, Luig[?ia] Zappa, Caterina Broggi, Maria Fraschi[?na] | [...] | tutti luga[?no] etc.</span></div>
+  <div class="row"><span class="k">English</span><span>Addresses, if you did not have them. Mariana Simoni, Luig[?ia] Zappa, Caterina Broggi, Maria Fraschi[?na] ... all [at] Luga[?no] etc. (secondary reading)</span></div>
+</div>
+<p class="legend">| = a dash in the print, dividing the cipher into words. [...] = unread; [?xx] = letters supplied from context, not from the cipher. Word breaks and capitals are ours. "[at]" in the English is a translator's word, not a hole.</p>
+<p>The names are women's names, given as cover addresses for letters to Mazzini. The same names are printed in clear elsewhere in vol. 65 as addresses at Lugano: "signora Marianna Simoni - signora Luigia Zappa - signora Caterina Broggi" on p. 284, and a "Sig. Maria Fraschina Guerri" near p. 386. That comparison was made after the decode, so it is a check, not a blind test.</p>
+
+<h2>How it was decoded</h2>
+<ul>
+  <li><strong>Key v1.0 (figure of record):</strong> Inferno I, lines 1-13, as printed in Project Gutenberg ebook 1012, letters only, accents stripped. The footnote says "first eight lines"; p. 216 uses lines up to XIII.</li>
+  <li><strong>Frozen first:</strong> the transcription and the key were frozen and stamped (11 Dec 2026, 19:12:55 UTC) before one scored decode (19:13:51 UTC).</li>
+  <li><strong>Key v1.1 (secondary):</strong> two lines emended, Inferno I.5 "esta" to "questa" and I.7 "Tant'" to "Tanto". Both were inferred from the p. 192 passage after the first pass, so the 52 of 62 is not a test.</li>
+  <li><strong>Disclosures:</strong> vol. 65 was seen in the census dry run, so p. 216 is not unseen data; and the last four groups (4 of 76 figures) were glimpsed under key line 5 before the freeze.</li>
+</ul>
+
+<h2>Checks</h2>
+<ul>
+  <li><strong>Held-out test of the key on p. 192:</strong> key built from the first two words only; the next 14 words of the editors' reading scored 60 of 86 letters (0.698), over the 65% line. Key shuffles: 0 of 5,000 at or above the real score at seed 20261112 and 0 of 5,000 at seed 7. Shuffled ciphertext: 0 of 5,000 at both seeds.</li>
+  <li><strong>Bare decode of p. 216, by letter-pair fit:</strong> shuffles at or above the real result: key shuffles 2 and 1 of 5,000, shuffled ciphertext 5 and 0 of 5,000 (seeds 20261112 and 7). Each beats more than 99.8% of its set, which meets the bar set in advance, but it is not 0 of 5,000 in every set.</li>
+  <li><strong>Blind second transcription:</strong> an isolated agent read the page images only, with no key or decode: 76 of 76 cipher figures on p. 216 agree, 4 of them marked doubtful by that reader.</li>
+  <li><strong>Names in clear (after the decode):</strong> v1.0 36 of 48 letters, v1.1 47 of 48.</li>
+</ul>
+
+<h2>How much is read?</h2>
+<p>33 of 62 letters on the first pass (0.532), counted letter by letter in the ledger: 33 read on the first pass, 19 more only with key v1.1, and 10 with no reading (33 + 19 + 10 = 62). Whole words: 4 of 10 on the first pass, 6 of 10 with v1.1. By our own 65% line the reading of record fails, and the passage is filed as decoded, not read. The Cyphersolver maintainers may judge otherwise.</p>
+
+<h2>What remains uncertain</h2>
+<ul>
+  <li>Letters 53-58 ("itdrri") read as nothing under either key. The edition of Dante Mazzini used is not identified, and lines 8 and 13 may differ from the Gutenberg text.</li>
+  <li>Letters 50-52 decode "ccv" where "Fraschina" wants "na". The printed "1. 1.13." may be mis-set; the autograph is needed.</li>
+  <li>Letter 18 does not give the "i" that "Luigia" needs; "ia" is supplied from the clear name.</li>
+  <li>The recipient is not identified, and nineteenth-century printed Inferno texts were not tried.</li>
+</ul>
+
+<h2>Who did what</h2>
+<p>Malcolm McBratney (Brisbane) directed the work and set its rules, working with Claude (Anthropic) sessions that ran the census, transcribed, applied the key, ran the controls and made the reading. The key comes from the Edizione Nazionale editors' footnote, reporting Valeggia. Filed as Cyphersolver PR #1935 on 12 Dec 2026; it is under review and has not been checked by the maintainer.</p>
+<div class="caveat-box">Claude sessions made the census, the transcription, the decode, the reading and the English; the blind second transcription was made by an isolated AI agent. No person has checked the transcription, the key or the reading against the page.</div>
+
+<h2>Sources</h2>
+<ol class="refs">
+  <li><em>Scritti editi ed inediti di Giuseppe Mazzini</em>, Edizione Nazionale, vol. 65 (Epistolario XXXVIII), p. 216 (<a href="https://archive.org/details/scrittieditiedin65mazz/page/n231/mode/1up">leaf n231</a>) and p. 192, footnote (<a href="https://archive.org/details/scrittieditiedin65mazz/page/n207/mode/1up">leaf n207</a>), via the Internet Archive.</li>
+  <li>Dante, <em>Inferno</em> I, Project Gutenberg <a href="https://www.gutenberg.org/ebooks/1012">ebook 1012</a> (key v1.0).</li>
+  <li>Cyphersolver <a href="https://github.com/dbourdeau/cyphersolver/pull/1935">PR #1935</a>, mazzini1859_lugano (open): transcription, keys, decodes, ledger, controls, blind reading, prior art and time-stamps.</li>
+</ol>
+</main>
+<footer class="site">Cipher Letters · Malcolm McBratney, Brisbane, with Claude (Anthropic) · Text CC BY 4.0 · The checks were done with AI tools and no person checked each record by hand.</footer>
+</body>
+</html>

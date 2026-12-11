@@ -16,6 +16,7 @@
 <p class="crumb"><a href="index.html">Cipher Letters</a> › Copenhagen, Rigsarkivet › 1627</p>
 <h1>Into a third week waiting for a galley: "Quem novit" to Christian IV, 20 July [1627 or 1628]</h1>
 <p class="dek">A traveller who signs only "Quem novit" ("whom you know") tells the king he has waited weeks for a galley and borrowed 3,000 thalers. Read in part, with the key recovered from the ciphertext alone, starting from a guessed salutation.</p>
+<p><strong>Update, 12 December 2026.</strong> Key B is confirmed by an independent key. Brice Dudout built his own key (H2) on images 443 right and 465 on 11 Nov 2026, before issue #450 was opened, and tested it once on lines 1-17 of image 466 left, kept back: 0.875 of 303 cipher letters covered, against a best of 0.548 for 200 shuffled keys. All 16 letter values the two keys share are the same. His files came in <a href="https://github.com/dbourdeau/cyphersolver/pull/1785">PR #1785</a>, merged 11 Dec 2026; the review found every shipped file matches its logged hash and the run reproduces exactly. In the maintainer's words it is "a confirmation of key_B, not a blind test", because H2 was tuned on the pages it was built from and its hashes were logged locally, with no time-stamp token. The read share of this letter does not change: 70 of 103.</p>
 <div class="badges">
   <span class="badge status">Read in part: 70 of 103 cipher units (67.96%)</span>
   <span class="badge">Key recovered from the ciphertext alone</span>
@@ -28,7 +29,7 @@
   <dt>Held at</dt><dd>Copenhagen, Rigsarkivet, TKUA, Speciel del, Nederlandene B.41 (1608-34), Arkivalieronline unit 261377, image 443 (right page)</dd>
   <dt>Cipher</dt><dd>Simple substitution of 23 letter-like signs for 21 letters, word by word among clear German; one sign without a value; code numbers 117 (twice) and 118</dd>
   <dt>Read</dt><dd>70 of 103 cipher units (67.96%) when each sign takes the value at least two of three readers give; 47 of 103 (45.63%) if all three must agree</dd>
-  <dt>Record</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/quemnovit1627">Cyphersolver, targets/quemnovit1627</a> (issue #450, PR #483, PR #588); maintainer's write-up: <a href="https://cyphersolver.com/quemnovit1627.html">quemnovit1627</a></dd>
+  <dt>Record</dt><dd><a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/quemnovit1627">Cyphersolver, targets/quemnovit1627</a> (issue #450, PR #483, PR #588; Brice Dudout's independent key in <a href="https://github.com/dbourdeau/cyphersolver/pull/1785">PR #1785</a>, merged 11 Dec 2026); maintainer's write-up: <a href="https://cyphersolver.com/quemnovit1627.html">quemnovit1627</a></dd>
 </dl></div>
 
 <figure class="leaf">
@@ -110,7 +111,7 @@
 
 <h2>Who did what</h2>
 <p>Malcolm McBratney (Brisbane) directed the work and set its rules, with Claude (Anthropic) sessions finding the letter, transcribing, building the key, reading and checking. He sent it as issue #450; Daniel Bourdeau checked it and asked for the files, which came in PR #483 and were integrated on 12 Nov 2026.</p>
-<p>Mark Vladimir Prizmic found and read the sibling letter of 25 July 1627 and showed that code 118 is not the place of writing. Brice Dudout reported on the issue an independent key, with 16 of 16 shared letter values equal to this one, and the value z for the sign without a value; he sent no files, so this is recorded as reported, not checked.</p>
+<p>Mark Vladimir Prizmic found and read the sibling letter of 25 July 1627 and showed that code 118 is not the place of writing. Brice Dudout reported on the issue an independent key, with 16 of 16 shared letter values equal to this one, and the value z for the sign without a value; his files came later in PR #1785 (merged 11 Dec 2026), where the maintainer checked them: a confirmation of key B, not a blind test.</p>
 <div class="caveat-box">Separate Claude sessions made all three transcriptions, the key and the reading. No person has compared any transcription with the image. The review of the reading was made by an AI model, not independently, and a person's review is still owed.</div>
 
 <h2>Sources</h2>
@@ -119,6 +120,7 @@
   <li>Cyphersolver, <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/quemnovit1627">targets/quemnovit1627</a>: key, three transcriptions, adjudication, reading, translation, holes and checks.</li>
   <li>Cyphersolver write-up: <a href="https://cyphersolver.com/quemnovit1627.html">quemnovit1627</a>.</li>
   <li>GitHub issue <a href="https://github.com/dbourdeau/cyphersolver/issues/450">#450</a>.</li>
+  <li>Cyphersolver <a href="https://github.com/dbourdeau/cyphersolver/pull/1785">PR #1785</a> (Brice Dudout, independent key H2 and its held-out test; merged 11 Dec 2026): <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/quemnovit1627/independent-1111">targets/quemnovit1627/independent-1111</a>.</li>
   <li>Mark Vladimir Prizmic, "Bethlen Gabor in Danish Cipher, 1627-1629: The Reports of Johann Schultetus and a New 'Quem novit' Letter in the Danish Rigsarkivet", Zenodo, <a href="https://doi.org/10.5281/zenodo.24210516">doi:10.5281/zenodo.24210516</a>.</li>
 </ol>
 </main>
