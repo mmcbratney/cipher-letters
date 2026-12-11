@@ -9,4 +9,4 @@ Every figure comes from the merged Cyphersolver files, or from the open pull req
 
 Updated 9 Dec 2026: added all-ciphers.html (every cipher by result) and a plain-words Gerlach explanation; Gerlach status corrected to 3 of 15 sections at the 95% bar.
 
-Updated 11 Dec 2026: Bonde sister letter a001 and its clear text (PRs #1779, #1797, merged); Gerlach source text identified (PR #1832, under review); evidence links moved to Zenodo v18; counts on Cyphersolver main (30 items: 1 complete, 22 read in part, 7 not read); new page finds.html (other finds and checks, not ciphers).
+Updated 11 Dec 2026: Bonde sister letter a001 and its clear text (PRs #1779, #1797, merged); Gerlach source text: first identified by Gilles Maranda (Zenodo 23949770, 4 Nov 2026); our PR #1832 adds supporting counts; evidence links moved to Zenodo v18; counts on Cyphersolver main (30 items: 1 complete, 22 read in part, 7 not read); new page finds.html (other finds and checks, not ciphers).
