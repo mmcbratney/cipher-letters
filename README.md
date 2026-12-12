@@ -13,4 +13,6 @@ Updated 11 Dec 2026: Bonde sister letter a001 and its clear text (PRs #1779, #17
 
 Updated 12 Dec 2026: new page mazzini-1859.html (Mazzini cipher postscript of 1859, decoded, not read; PR #1935, under review); quemnovit-1627.html notes that Brice Dudout's independent key confirms key B (PR #1785, merged 11 Dec 2026); finds.html adds eleven results filed on Zenodo on 11-12 Dec 2026 (three maths, eight old measurements rechecked), each filed, not peer reviewed.
 
+Updated 12 Dec 2026 (afternoon): finds.html adds A403328 proof version 1.4 (Zenodo 25110793), Tuscarora soundings (25108701) and Strzelecki altitudes (25109546); all-ciphers.html adds the Tuscan "not deciphered" groups as stopped (only 7 groups).
+
 Corrections, 12 Dec 2026: Capponi doc. 8 was read first by Jonathan Shobrook (Zenodo 24426768, 21 Nov 2026) with the doc. 6 gloss key, before our attempt (all-ciphers.html, near-miss round); A398794 a(30)-a(33) were deposited first by Omar Javier Said Duran (Zenodo 25061681, 10 Dec 2026; our values agree, an independent confirmation) and the A352322 conjecture was claimed proved by Tony Newton (Zenodo 24419487, 21 Nov 2026) before our numerical check (finds.html).
