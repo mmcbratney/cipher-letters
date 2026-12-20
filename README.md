@@ -11,6 +11,8 @@ Updated 9 Dec 2026: added all-ciphers.html (every cipher by result) and a plain-
 
 Updated 11 Dec 2026: Bonde sister letter a001 and its clear text (PRs #1779, #1797, merged); Gerlach source text: first identified by Gilles Maranda (Zenodo 23949770, 4 Nov 2026); our PR #1832 adds supporting counts (merged 11 Dec 2026); evidence links moved to Zenodo v18; counts on Cyphersolver main (30 items: 1 complete, 22 read in part, 7 not read); new page finds.html (other finds and checks, not ciphers).
 
+Updated 20 Dec 2026: Gerlach correction. Gilles Maranda published a full transcription and decipherment of MS.309 on Zenodo (23949770) on 4 Nov 2026, with George Lasry's decryption of pp.7-10 and 13-30 inside it, before our first contribution (11 Nov 2026). Our page's "no published reading was found" is withdrawn; the method badge now follows Cyphersolver ("read from existing decipherment").
+
 Updated 12 Dec 2026: new page mazzini-1859.html (Mazzini cipher postscript of 1859, decoded, not read; PR #1935, merged 12 Dec 2026); quemnovit-1627.html notes that Brice Dudout's independent key confirms key B (PR #1785, merged 11 Dec 2026); finds.html adds eleven results filed on Zenodo on 11-12 Dec 2026 (three maths, eight old measurements rechecked), each filed, not peer reviewed.
 
 Updated 12 Dec 2026 (afternoon): finds.html adds A403328 proof version 1.4 (Zenodo 25110793), Tuscarora soundings (25108701) and Strzelecki altitudes (25109546); all-ciphers.html adds the Tuscan "not deciphered" groups as stopped (only 7 groups).
