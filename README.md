@@ -15,4 +15,6 @@ Updated 12 Dec 2026: new page mazzini-1859.html (Mazzini cipher postscript of 18
 
 Updated 12 Dec 2026 (afternoon): finds.html adds A403328 proof version 1.4 (Zenodo 25110793), Tuscarora soundings (25108701) and Strzelecki altitudes (25109546); all-ciphers.html adds the Tuscan "not deciphered" groups as stopped (only 7 groups).
 
+Updated 20 Dec 2026: finds.html adds four records filed on Zenodo on 20 Dec 2026, each filed, not peer reviewed: proofs for A363041 (25439826; OEIS edit submitted for review) and for A383915, A386849 and A383776 (25439874), corrections to comments in A370753 (25440061), and an identification of the brig Freden of Gothenburg, lost on the Goodwin Sand in 1787 (25439762). AI-checked; no person has checked this by hand.
+
 Corrections, 12 Dec 2026: Capponi doc. 8 was read first by Jonathan Shobrook (Zenodo 24426768, 21 Nov 2026) with the doc. 6 gloss key, before our attempt (all-ciphers.html, near-miss round); A398794 a(30)-a(33) were deposited first by Omar Javier Said Duran (Zenodo 25061681, 10 Dec 2026; our values agree, an independent confirmation) and the A352322 conjecture was claimed proved by Tony Newton (Zenodo 24419487, 21 Nov 2026) before our numerical check (finds.html).
