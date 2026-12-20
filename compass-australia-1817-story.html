@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Needles in the Bush: compass readings in colonial Australia, 1817 to 1875 · Cipher Letters</title>
+<meta name="description" content="Story 25 of 32: Needles in the Bush: compass readings in colonial Australia, 1817 to 1875. AI-written narrative, draft v0; no person has checked it by hand.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="index.html">Cipher Letters</a>
+  <nav><a href="index.html">All letters</a><a href="all-ciphers.html">All ciphers</a><a href="stories.html">Stories</a><a href="finds.html">Other finds</a><a href="method.html">Method</a><a href="about.html">About</a></nav>
+</header>
+<main>
+<p class="crumb"><a href="index.html">Cipher Letters</a> › <a href="stories.html">Stories</a> › Story 25</p>
+<div class="caveat-box">AI-written narrative (Claude, Anthropic) for Malcolm McBratney, draft v0.1, 20 December 2026. Built from the source page Other finds and checks, the research records <a href="https://doi.org/10.5281/zenodo.25091035">10.5281/zenodo.25091035</a> and <a href="https://doi.org/10.5281/zenodo.25107082">10.5281/zenodo.25107082</a> and published background. Imagined passages are marked as such. No person has checked this by hand.</div>
+<h1>Needles in the Bush: compass readings in colonial Australia, 1817 to 1875</h1>
+<p class="legend">The record behind this story is listed on <a href="finds.html">Other finds and checks</a>.</p>
+<p>Draft v0.1, 20 December 2026. A narrative written from the records, with the background researched. Where the story fills a gap with imagination, it says so. AI-written (Claude, Anthropic) for Malcolm McBratney; no person has checked it by hand.</p>
+<hr>
+<p>It starts with a short phrase that turns up again and again in the journals of Australian explorers: “variation of the compass”, followed by a number of degrees, east or west. It’s easy to skim past. It looks like housekeeping. But each of those lines is a scientific measurement, made in a particular place on a particular day, of something that never stands still: the Earth’s magnetic field.</p>
+<h2>Why a compass needs correcting</h2>
+<p>A compass needle doesn’t point to true north. It points to magnetic north, and the angle between the two, called declination or variation, changes from place to place and from year to year as the field deep inside the Earth slowly shifts. An explorer steering by compass across unmapped country had to know that angle, or every bearing would be wrong, and the error would grow with every mile.</p>
+<p>So the careful ones measured it, usually by taking the compass bearing of the Sun or a star whose true direction they could calculate. Then they wrote it down.</p>
+<h2>Ten explorers</h2>
+<p>The project went through the published journals of ten Australian land explorers, from John Oxley’s expeditions of 1817 to Ernest Giles’s crossings of the 1870s: Oxley, Charles Sturt, Thomas Mitchell, Edward Eyre, Augustus and Francis Gregory, Edmund Kennedy, John McDouall Stuart, John Forrest and Giles. The text came from 20 Project Gutenberg editions of their printed journals.</p>
+<p>I’m marking this as imagination: I picture an explorer at dusk, the horses hobbled, setting up a compass on a flat stone and waiting for the first star, then scratching the figure into a notebook that would end up, years later, as a line of print in London.</p>
+<p>Out of those journals came 79 dated readings of declination. The next question was whether anyone had collected them before.</p>
+<h2>The database of the past</h2>
+<p>Geophysicists have been gathering old compass readings for decades, because they’re the only direct record of how the magnetic field behaved before modern observatories. Much of that work is pooled in HISTMAG, an open database built by Patrick Arneitz and colleagues, which holds more than 155,000 historical declination measurements. There is also gufm1, a model of the field from 1590 to 1990 built by Andrew Jackson, Art Jonkers and Matthew Walker in 2000, largely from ships’ logs.</p>
+<p>Under a matching rule fixed in advance, 61 of the 79 explorer readings are not in HISTMAG. Thirty-seven of the readings give a latitude and longitude, and 22 of those are among the 61.</p>
+<p>Are they any good? The test was to compare them with gufm1 and then shuffle the readings among the places and dates thousands of times to see how often a random pairing did as well. In 5,000 shuffles, at two different random seeds, none did. The explorers’ needles were tracking the real field.</p>
+<h2>Georg Neumayer’s survey</h2>
+<p>The second part of this story belongs to a man who did nothing but this.</p>
+<p>Georg Neumayer was born in 1826 in Kirchheimbolanden, in the Palatinate. In Melbourne he ran magnetic observations at the Flagstaff Observatory, and between 1858 and 1864 he crossed the colony of Victoria measuring declination, dip and the strength of the field, at more than 230 places. He printed the results in 1869. Later he directed the German Maritime Observatory in Hamburg, and Germany’s Neumayer Station in Antarctica bears his name.</p>
+<p>His stations had never been turned into a table that a computer could read. The project transcribed all 239 station entries. That brought its own puzzle: Neumayer printed no longitudes, so each station had to be placed by matching its name in a gazetteer, under rules fixed in advance. 153 were placed.</p>
+<p>None of Neumayer’s stations is in HISTMAG under the matching rule. For 138 stations, the median difference from the gufm1 model is 0.30 degrees. The best 1% of 5,000 shuffled pairings could do no better than 0.63 degrees. Of eight stations that differ by more than a degree, three are places where Neumayer himself reported local magnetic attraction, rocks that pull the needle. Five lie in far-west Victoria.</p>
+<h2>What we know, and what we don’t</h2>
+<p>We know, from the two records filed on Zenodo:</p>
+<ol>
+<li>Ten explorers’ published journals hold 79 dated declination readings from 1817 to 1875, and 61 of them are not in HISTMAG under the frozen rule.</li>
+<li>Neumayer’s 239 station entries are now in a machine-readable table; 153 are placed, and none is in HISTMAG.</li>
+<li>Both sets match the gufm1 model far better than shuffled pairings do.</li>
+</ol>
+<p>We don’t know, or can’t claim:</p>
+<ol>
+<li>That the explorers’ figures are exactly what they wrote. They come from printed editions, as transcribed by Project Gutenberg, not from the manuscripts.</li>
+<li>Exactly where every Neumayer station was. Places come from gazetteer rules.</li>
+<li>That any reading is a confirmed record. They are candidate additions for HISTMAG, waiting on its keepers.</li>
+</ol>
+<p>Filed, not peer reviewed, and no person has checked each record by hand.</p>
+<p>Every one of those small figures in an explorer’s journal was somebody stopping, in difficult country, to get the science right. It seems only fair to put them where they can be used.</p>
+<p class="legend"><strong>Sources.</strong> Finds page, section 5 (<a href="finds.html">finds.html</a>). Research records: Magnetic declination readings in published journals of Australian land explorers, 1817-1875, compared with HISTMAG (Zenodo, <a href="https://doi.org/10.5281/zenodo.25091035">doi:10.5281/zenodo.25091035</a>); Neumayer’s magnetic survey of Victoria (1858-64): a machine-readable station table (Zenodo, <a href="https://doi.org/10.5281/zenodo.25107082">doi:10.5281/zenodo.25107082</a>); both filed, not peer reviewed. Background: Arneitz et al., “The HISTMAG database”, Geophysical Journal International 210 (2017); Jackson, Jonkers and Walker, “Four centuries of geomagnetic secular variation from historical records”, Phil. Trans. R. Soc. A 358 (2000); Morrison, D., “Georg Neumayer’s magnetic survey of the colony of Victoria 1858-1864”, Proceedings of the Royal Society of Victoria 123 (2011); Wikipedia, “Georg von Neumayer” (read 20 Dec 2026).</p>
+<p>AI-written narrative (Claude, Anthropic), draft v0.1, 20 December 2026. No person has checked this by hand.</p>
+<p class="crumb"><a href="bellamy-bengal-1729-story.html">‹ Story 24</a> · <a href="stories.html">All 32 stories</a> · <a href="humboldt-needle-1799-story.html">Story 26 ›</a></p>
+</main>
+<footer class="site">Cipher Letters · Malcolm McBratney, Brisbane, with Claude (Anthropic) · Text CC BY 4.0 · Pictures are shown under each holder’s own licence, named in each caption. · The stories were written by AI (Claude, Anthropic) and no person has checked them by hand.</footer>
+</body>
+</html>
